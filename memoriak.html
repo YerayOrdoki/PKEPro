@@ -99,12 +99,56 @@
                     </div>
                 </div>
             </section>
+            <section class="bg-white border rounded-3 p-4 p-md-5 mt-4" aria-labelledby="memoriaIragazkiak">
+                <h2 id="memoriaIragazkiak" class="h3 fw-bold mb-3">Aurreko memorien adibideak</h2>
+                <p class="lh-lg">Iragazi adibide-erregistroak espezialitatearen, ikasturtearen edo sailaren arabera.
+                    Memoria osoak EHUko ADDI bilduman kontsulta ditzakezu.</p>
+                <div class="row g-3 align-items-end mb-3">
+                    <div class="col-12 col-md-4">
+                        <label for="espezialitateIragazkia" class="form-label fw-semibold">Espezialitatea</label>
+                        <select id="espezialitateIragazkia" class="form-select">
+                            <option value="">Espezialitate guztiak</option>
+                        </select>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label for="ikasturteIragazkia" class="form-label fw-semibold">Ikasturtea</label>
+                        <select id="ikasturteIragazkia" class="form-select">
+                            <option value="">Ikasturte guztiak</option>
+                        </select>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label for="sailIragazkia" class="form-label fw-semibold">Saila</label>
+                        <select id="sailIragazkia" class="form-select">
+                            <option value="">Sail guztiak</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <button id="iragazkiakGarbitu" class="btn btn-outline-dark" type="button">Iragazkiak
+                            garbitu</button>
+                    </div>
+                </div>
+                <p id="memoriaEmaitzak" class="fw-semibold" aria-live="polite" role="status"></p>
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">
+                        <caption class="visually-hidden">Aurreko Gradu Amaierako Lanen memoria-adibideak</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Izenburua</th>
+                                <th scope="col">Espezialitatea</th>
+                                <th scope="col">Saila</th>
+                                <th scope="col">Ikasturtea</th>
+                                <th scope="col">Esteka</th>
+                            </tr>
+                        </thead>
+                        <tbody id="memoriaTaula"></tbody>
+                    </table>
+                </div>
+            </section>
             <aside class="bg-white border border-dark rounded-3 p-4 mt-4" aria-labelledby="sarbideOharra">
                 <h2 id="sarbideOharra" class="h5 fw-bold">Oharra: kanpoko kontsulta</h2>
-                <p class="lh-lg mb-0">Bi botoiek EHUren kanpoko orrialdeak irekitzen dituzte: posterrak Fakultatearen
-                    webgunean eta memoriak ADDI biltegian. Gida honek ez du oraindik memorien barne-bilatzailerik edo
-                    ikasturtearen araberako iragazkirik. Webgune hau eskola-ariketa da eta ez ditu EHUko iturri
-                    ofizialak ordezkatzen.</p>
+                <p class="lh-lg mb-0">Goiko taulako erregistroak adibideak dira, eta estekek EHUko ADDI memoria-bilduma
+                    irekitzen dute; erregistro ofizialak eta posterrak EHUren kanpoko webguneetan kontsulta daitezke.
+                    Webgune hau eskola-ariketa da eta ez ditu EHUko iturri ofizialak ordezkatzen.</p>
             </aside>
             <section class="bg-white border rounded-3 p-4 p-md-5 mt-4" aria-labelledby="irakurketa">
                 <h2 id="irakurketa" class="h4 fw-bold">Lan bat aztertzeko gida laburra</h2>
@@ -127,6 +171,7 @@
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="src/js/accessibility.js"></script>
+    <script src="src/js/memoriak.js"></script>
 </body>
 
 </html>
