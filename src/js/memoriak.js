@@ -61,7 +61,10 @@ document.addEventListener('DOMContentLoaded', function () {
     var estekaGelaxka = document.createElement('td');
     var esteka = document.createElement('a');
     esteka.href = memoria.url;
-    esteka.textContent = 'ADDI bilduma ireki';
+    esteka.textContent = 'Ireki ADDIn (kanpoko webgunea)';
+    esteka.setAttribute('rel', 'noopener');
+    esteka.target = '_blank';
+    esteka.setAttribute('aria-label', memoria.izenburua + ' (kanpoko webgunea, leiho berrian irekitzen da)');
     estekaGelaxka.appendChild(esteka);
     errenkada.appendChild(estekaGelaxka);
     taula.appendChild(errenkada);
