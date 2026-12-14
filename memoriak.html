@@ -52,9 +52,9 @@
                                 <li class="breadcrumb-item active text-dark" aria-current="page">Aurreko GrAL</li>
                             </ol>
                         </nav>
-                        <p class="text-primary-emphasis fw-semibold">Adibideak eta ideiak</p>
+                        <p class="text-primary-emphasis fw-semibold">Aurreko lanak</p>
                         <h1 class="display-5 fw-bold">Aurreko lanetatik ikasi</h1>
-                        <p class="lead mb-0">Aurkitu inspirazioa posterretan eta sakondu lan osoen memorietan.</p>
+                        <p class="lead mb-0">Aurkitu aurreko lanen posterrak eta memoriak.</p>
                     </div>
                     <div class="col-12 col-lg-5">
                         <div class="ratio ratio-4x3"><img src="src/img/memoriak-elkarlana.webp"
@@ -87,89 +87,42 @@
                             <div class="card-body d-flex flex-column p-4 p-md-5">
                                 <p class="text-primary-emphasis fw-semibold">Irakurketa sakona</p>
                                 <h3 class="h2 fw-bold mb-3">Lan osoen memoriak</h3>
-                                <p class="lh-lg">Aurreko urteetako ikasleen lan osoak kontsultatzeko, jo EHUko ADDI
-                                    biltegi digitalera.</p>
-                                <p class="bg-light border rounded-3 p-3 lh-lg mb-4">Nora jo: ADDI biltegi digitalean,
-                                    Informatika Fakultateko gradu amaierako lanen bilduma.</p><a
-                                    class="btn btn-dark mt-auto py-3 px-4"
-                                    href="https://addi.ehu.eus/handle/10810/13137?locale-attribute=eu">Memoriak ikusi
-                                    ADDIn</a>
+                                <p class="lh-lg">Aurreko urteetako lanen memoria osoak kontsultatzeko, aukeratu zure
+                                    espezialitateari dagokion bilduma beheko esteketatik.</p>
+                                <p class="bg-light border rounded-3 p-3 lh-lg mb-0">Lan guztiak EHUko ADDI biltegi
+                                    digitalean daude eskuragarri.</p>
                             </div>
                         </article>
                     </div>
                 </div>
             </section>
-            <section class="bg-white border rounded-3 p-4 p-md-5 mt-4" aria-labelledby="memoriaIragazkiak">
-                <h2 id="memoriaIragazkiak" class="h3 fw-bold mb-3">Aurreko memorien adibideak</h2>
-                <p class="lh-lg">Iragazi adibide-erregistroak espezialitatearen, ikasturtearen edo sailaren arabera.
-                    Memoria osoak EHUko ADDI bilduman kontsulta ditzakezu.</p>
-                <div class="row g-3 align-items-end mb-3">
+            <section class="bg-white border rounded-3 p-4 p-md-5 mt-4" aria-labelledby="memoriaAdarrak">
+                <h2 id="memoriaAdarrak" class="h3 fw-bold mb-3">Memoriak espezialitatearen arabera</h2>
+                <p class="lh-lg">Kontsultatu aurreko Gradu Amaierako Lanen memoriak zure espezialitateari dagokion
+                    ADDI bilduman.</p>
+                <div class="row g-3">
                     <div class="col-12 col-md-4">
-                        <label for="espezialitateIragazkia" class="form-label fw-semibold">Espezialitatea</label>
-                        <select id="espezialitateIragazkia" class="form-select">
-                            <option value="">Espezialitate guztiak</option>
-                        </select>
+                        <a class="btn btn-dark w-100 h-100 d-flex align-items-center justify-content-center py-3 px-4"
+                            href="https://addi.ehu.eus/handle/10810/13138" target="_blank" rel="noopener"
+                            aria-label="Konputazioko memoriak (kanpoko webgunea, leiho berrian irekitzen da)">
+                            Konputazioa
+                        </a>
                     </div>
                     <div class="col-12 col-md-4">
-                        <label for="ikasturteIragazkia" class="form-label fw-semibold">Ikasturtea</label>
-                        <select id="ikasturteIragazkia" class="form-select">
-                            <option value="">Ikasturte guztiak</option>
-                        </select>
+                        <a class="btn btn-dark w-100 h-100 d-flex align-items-center justify-content-center py-3 px-4"
+                            href="https://addi.ehu.eus/handle/10810/13140" target="_blank" rel="noopener"
+                            aria-label="Software Ingeniaritzako memoriak (kanpoko webgunea, leiho berrian irekitzen da)">
+                            Software Ingeniaritza
+                        </a>
                     </div>
                     <div class="col-12 col-md-4">
-                        <label for="sailIragazkia" class="form-label fw-semibold">Saila</label>
-                        <select id="sailIragazkia" class="form-select">
-                            <option value="">Sail guztiak</option>
-                        </select>
-                    </div>
-                    <div class="col-12">
-                        <button id="iragazkiakGarbitu" class="btn btn-outline-dark" type="button">Iragazkiak
-                            garbitu</button>
+                        <a class="btn btn-dark w-100 h-100 d-flex align-items-center justify-content-center py-3 px-4"
+                            href="https://addi.ehu.eus/handle/10810/13139" target="_blank" rel="noopener"
+                            aria-label="Konputagailuen Ingeniaritzako memoriak (kanpoko webgunea, leiho berrian irekitzen da)">
+                            Konputagailuen Ingeniaritza
+                        </a>
                     </div>
                 </div>
-                <aside class="bg-white border border-dark border-3 rounded-3 p-4 mt-4"
-                    aria-labelledby="sarbideOharra">
-                    <h2 id="sarbideOharra" class="h5 fw-bold">Esteka ez bada irekitzen</h2>
-                    <p class="lh-lg">Memoria-estekek EHUko ADDI biltegi digitala irekitzen dute (kanpoko webgunea),
-                            eta batzuetan "403 Forbidden" (Request forbidden by administrative rules) mezua ager
-                            daiteke. Horrek esan nahi du ADDIk eskaera blokeatu duela; gune honen akatsa ez da.</p>
-                    <ul class="lh-lg">
-                            <li><strong>Eduroam sarea:</strong> ADDIk sare horretatik datozen sarbideak blokeatu ditzake;
-                                saiatu mugikorraren datuekin edo beste Wi-Fi batekin.</li>
-                            <li><strong>VPN edo proxy:</strong> desaktibatu eta berriro saiatu.</li>
-                            <li><strong>Bilduma-orriak:</strong> lan zehatzen fitxak ireki zuzenean.</li>
-                            <li><strong>Mantentze-lanak:</strong> itxaron minutu batzuk.</li>
-                    </ul>
-                    <p class="lh-lg mb-0">Ez bada konpontzen, bilatu memoriak <a
-                            href="https://www.ehu.eus/eu/web/informatika-fakultatea/ikas/ikasketak/gradu-amaierako-proiektua">EHUko
-                            GrAL orrian</a>. Webgune hau eskola-ariketa da eta ez ditu EHUko iturri ofizialak
-                            ordezkatzen.</p>
-                </aside>
-                <p id="memoriaEmaitzak" class="fw-semibold" aria-live="polite" role="status"></p>
-                <div class="table-responsive">
-                    <table class="table table-striped table-hover align-middle">
-                        <caption class="visually-hidden">Aurreko Gradu Amaierako Lanen memoria-adibideak</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Izenburua</th>
-                                <th scope="col">Espezialitatea</th>
-                                <th scope="col">Saila</th>
-                                <th scope="col">Ikasturtea</th>
-                                <th scope="col">Esteka</th>
-                            </tr>
-                        </thead>
-                        <tbody id="memoriaTaula"></tbody>
-                    </table>
-                </div>
-            </section>
-            <section class="bg-white border rounded-3 p-4 p-md-5 mt-4" aria-labelledby="irakurketa">
-                <h2 id="irakurketa" class="h4 fw-bold">Lan bat aztertzeko gida laburra</h2>
-                <p class="lh-lg">Adibide bat irakurtzean, galdera hauek erabil ditzakezu zure lana antolatzeko:</p>
-                <ul class="lh-lg mb-0">
-                    <li>Zer arazo edo behar lantzen du?</li>
-                    <li>Nola azaltzen ditu helburuak eta erabilitako metodologia?</li>
-                    <li>Nola aurkezten ditu emaitzak, mugak eta ondorioak?</li>
-                </ul>
             </section>
             <div class="mt-4"><a class="btn btn-outline-dark py-3 px-4" href="araudia.html">Memoriari buruzko araudia
                     ikusi</a></div>
@@ -183,7 +136,6 @@
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="src/js/accessibility.js"></script>
-    <script src="src/js/memoriak.js"></script>
 </body>
 
 </html>
