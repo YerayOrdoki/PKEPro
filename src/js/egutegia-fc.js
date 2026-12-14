@@ -30,7 +30,6 @@ document.addEventListener('DOMContentLoaded', function () {
     themeSystem: 'bootstrap5',
     locale: 'eu',
     initialView: 'dayGridMonth',
-    initialDate: '2026-11-26',
     firstDay: 1,
     validRange: { start: '2026-10-01', end: '2027-11-01' },
     headerToolbar: { left: 'prev,next today', center: 'title', right: '' },
