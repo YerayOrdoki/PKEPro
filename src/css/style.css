@@ -160,6 +160,36 @@
   color: #fff !important;
 }
 
+.kontraste-altua .fc-day-today {
+  background-color: #ff0 !important;
+  color: #000 !important;
+  outline: 3px solid #fff;
+  outline-offset: -3px;
+  box-shadow: inset 0 0 0 3px #000 !important;
+}
+
+.kontraste-altua .fc-day-today .fc-daygrid-day-frame,
+.kontraste-altua .fc-day-today .fc-daygrid-day-top,
+.kontraste-altua .fc-day-today .fc-daygrid-day-events,
+.kontraste-altua .fc-day-today .fc-daygrid-day-bg {
+  background-color: #ff0 !important;
+  color: #000 !important;
+  border: 0 !important;
+}
+
+.kontraste-altua .fc-day-today .fc-daygrid-day-number {
+  display: inline-flex;
+  min-width: 2rem;
+  min-height: 2rem;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #000 !important;
+  border-radius: 0.25rem;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 0.15rem;
+}
+
 .kontraste-altua .btn,
 .kontraste-altua .fc-button,
 .kontraste-altua .accordion-button {
